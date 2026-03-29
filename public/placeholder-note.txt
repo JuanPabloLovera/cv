@@ -1,0 +1,4 @@
+Agrega aquí tus archivos públicos finales, por ejemplo:
+- cv-juan-pablo-lovera-romero.pdf
+- imagenes
+- favicon real
